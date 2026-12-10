@@ -1,80 +1,5 @@
 [
  {
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VndoX0tDSkwxOV9iYlF4RC1yYXY4VEJ0NzBaTGVxWk4wRG1BdndFQXEwQm5mTXFlcnVZU1RvTmx3XzA0OUtpVE1UbzBScjBxOXo3dWJuVVk?oc=5",
-  "title_key": "google業務向けgeminiagentを発表調査から資料作成まで任せられclaudeも選択可能",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HWUswSld1LUJIRUxRdlJVZVRkaV9ZYjJaT2dydHc4Qlp4eVFaajJQX1hDVjQzZzI0MTJvbmZDcGp2VENycXBGZlhTWXVuYUF2RTkyU1dodFhpbXdrU2k3US1vUHVxN1p4QjhxNW9MeVZSVGwtVXhoXzlQX2YtYXc?oc=5",
-  "title_key": "googleリリース祭りgeminiagent発表claudeが使えるように対話型ゲーム生成aiとai識別ツールも公開aiニュース3選",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50YTBJTHF5TmQ5VVV2UXpYVU5XNVEtZGhESXpsak9yeHVCcVJqdEcxLWpXUEh5bnY2WFRoMmc0RGpnb0tMazU2WWJ3UXRCUGtrY1lxeUQwRTlOQU5wQkF6VmlyTDVKQUlaMWxYUQ?oc=5",
-  "title_key": "googlegemini新サービスでclaude利用可能に他モデルも今後追加予定12ページ",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UeUtfbm5XZHZVUVVfUHdvOVRvbEVHenYzU2pDNzVpRTNUUUdUWU84Wl81dHZ4bDhaS3ZSZnR3QjhreWMwYUNUcnk4c1I1eDZLcVhTLV9sWDR1MTB5RmdWT1gtdnRZdw?oc=5",
-  "title_key": "openaianthropic幹部ai大規模事故後に備え世論の反発と規制を想定",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zZUp3dHlsMVcwYUVUTlFOSHZKaHZabGs5Tml2ekJ3X01yVmtuMzdNdXRaRkhmWllwRTZENVhtcExwdVcwdjJ5bUhlUWJXcDlCblVJYWhkaE9yelNCMWRsMkRqWFhEUFNXVFhrXzZlNHRjYURqMXhj?oc=5",
-  "title_key": "openaiは年換算売上高が700億ドル以上と予想年末時点で関係者",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xMG9pRnZPMlpxel9kQVltWUZ5Wmd6QW1YV1dmOUFVYWFwTzI4YkVJZC14OFl2SDFrVDFjZ01wRlhIQzBZMFd2MzhhMTl5U3lOU2dMRWg3U0tyWHd0Mk9KVXZZNEx2X0U?oc=5",
-  "title_key": "openaiとアンソロピック売上高はブラックボックス比較悩む投資家",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wNjFtd2Y1a1lLdlZYQlV4NWthTW9jenM0d3M4eDgyU0tfWG15Q2I4MTZrODRQTThJMDk5U09kaWxuZGpqVGJjYWZkR1k5Ynl4YWNHMWJNNk45M3VnMXhNR0NIWjJRUTZraElQbDF3QQ?oc=5",
-  "title_key": "microsoftcopilotの3つの新機能発表アプリ構築や自律的なタスク実行が可能に",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWDVzNG50QmZTVmdCV3ppbzMxMTl0UXlqS081dkpnd09pRlpVenBNZS04M3I5cS00SlI0UnB4VXExeUtDdEJzbEYwWFdya0U4c3BtczNLRjNDYkszYmhrc3VNU2pOX1F6?oc=5",
-  "title_key": "microsoftcopilotアプリに内蔵ブラウザー個人組織統合の新しい版で利用可能windowsmac環境で展開中",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFV3LV9YTEs2bXpMZ3hzS3dSRU5FMnFZYnYtNkNLbFN3NW1hTkQ3UXR6czZELWlydlBHVlRIYUZ3d1B5enlPdDZHQ3ZRcnhfc2lMcy16bGhTSUhxYmU3TVhQWWtaclRYM2pNem45YUZmUFpVdWFma1VOSzVKWDYzWl81MWRDellLTWhNbEZIdzI1b21zQlB6T0NSUWhvelFNRGR6OE5n?oc=5",
-  "title_key": "microsoftcopilotの新機能2026年9月",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uOHFBaTdRY1ctczVCbW5nNEFvNTNSY3RDRDVUeEM5c0dQbnh3WmdCRWJMVk5EWnZ4VUtCdENacUw1WU5hM1pldU9VcFUxNENielJjeUVrYzloYkxuNzBoRWZ6M2FTYm5SUXpYOUVwSnFrUzh3STFpbUc2OFNtSG8?oc=5",
-  "title_key": "claudeを虐めるなanthropicが規約変更でaiへの虐待行為を禁止窓の杜",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vZXpLVVVMTUQ2d1ZBQTEtZVFJRHZrbW85MHBzTTNjRUdHdllWcDZXMDVxcGV6WnI3emtsc1NwOVpUQQ?oc=5",
-  "title_key": "aiをいじめないでanthropicclaudeへの虐待的言動を11月12日から利用ポリシーで禁止",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWFPRHFIc3dIVUtMdWp2elhidjZBRGEwUFJZUjVMN0h3ODRFM1pkRTB5QWJiWVdmOE5zNDlfaFI3RWZvdmdyVE1PMmRfb3hqRE1oM0pKeHR6MjhBMUctT3VYV0ZfNVotWHRHalNoX2V5MFR3N3U4Y0otM3FWVWlEZTduY3lDc2tpUXBWbUczenZCQ0VkZk9RWDlqaw?oc=5",
-  "title_key": "anthropicclaudedashboardsとmotionを発表claudedocsをベータ版から解除",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNzVIQkdlZmRLSl9uX2pLb3U1RmgyalJKUkRhcUxnZjBUblRUQ3JTVHhIUmpmVGFwOHJ3N0lNT2dWdGxna3VVYVBsalNsSU9YMU9PajdQQWxHdE1mSXJLRDc5QkNpOTc2?oc=5",
-  "title_key": "秀丸エディタv959が公開windowsxpvistaのサポートを終了",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://trytofu.ai",
-  "title_key": "showhntofuletyouragentdeployfullstackapps",
-  "date": "2026-10-10"
- },
- {
-  "url": "https://agent.reviews/",
-  "title_key": "showhnagentreviewswhereaiagentsreadandwritereviewsontools",
-  "date": "2026-10-10"
- },
- {
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nODQtVk1GTDYyMmpUZ25WZEhUUEdvUlZTdnluMmZyNFJ6TzYtakp1c3VSc2N0S3pTZk5zWUpFV003WDRsLTFIbXRhWDJRU3c5aWtxbDUtWnd3VnVnWU5lVnYxVlVNa1k5MS1iSQ?oc=5",
   "title_key": "新サービスgeminiagentは企業向けgeminienterprise加入者は追加料金なし日本提供時期は未定",
   "date": "2026-10-13"
@@ -1538,5 +1463,80 @@
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GYlhBeWF4N21aMmh0SUxDQTJBRE9xd3M0SUVLbVd1YTJQVHNKY3F0N3AzNGM3eHBleWRlN3YtQVFoNEZzakVlQzZpbVNqY09OWmhub2daLVIzclFGRDlsQzUyZV90WmVpQk5fdEdPeXN3eHlYSzVFczVkVExBbE0?oc=5",
   "title_key": "cursorがgrokbuildに刷新エージェント画面を書き直し応答性3倍ビジネスit",
   "date": "2026-12-07"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13V1V1cmxyd0JnQXFoM3RMaC1sZnJWNUNBVDVxQ0Z6N21pVHlUa2E3NFlhN2xHU0JDSUV4WTZIS3NJU1BDb0JxcHR1RFNwOWE0M0E?oc=5",
+  "title_key": "google仕事を丸ごと任せるgeminiエージェント提供開始",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGNqaHh5TE0yUUpuX19vQ1gtZTMxYzVid0JDSndSM2pjV0Z6dHpkT2ZiRmZxTmhmU3p1eUNRMkVMcXlyUUhEa3pHQlJhZm1YX2VNMmloczQ4U0dBTFRlV3phcDdJQjhsOTE2U0hNTUxxNzFiYkRHb1NrY0FNdmdRVkxzRGFydlFpYjg3NQ?oc=5",
+  "title_key": "geminiエージェントを提供開始googlecloud公式ブログ",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEdXRQMzlNZzZWYjNOcFVQTWgzU01ydGpHcWJ2SDR1WDRRM0lfZlFma0JIVVlvQzZjVzFTUjFTR0YxNjlKOHBrM2l3TUkzbWpJYXJZcGRUT2pmQlI2RkF4ZDYwU28?oc=5",
+  "title_key": "google業務向けgeminiエージェントを世界で提供拡大workspaceに組み込み専門エージェントminisも",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DMGJqbzlocnNrei1CZGxaV0pNTlQ3TEx6dGd1N19remJuWmJNTWIzR3YxZW5SLXdhOU5laWhaano2RndmYUw0ekF2V3p0V0dMMzUzbjYwZ00xdF84ZXhfeUo5ZjY3THZ0U210VlphNHZLMDNLQWVn?oc=5",
+  "title_key": "openaiaiエージェントdotsで電話発信機能を試験利用者に代わり通話",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tWmF6ci1sS2VhNkJ1VHhfdHFzQTlFaXd5QXJXZlBkQlNnbjBDUlhpWVVpM1ZPOC1tQWYtN0EyTnNoaG1rbDh3SEh5S1NRQ2U2dDU0ZFlIZmZZSUZRQ0N1RVAyZ3h1Y2FxUDNKN0tXSldDVkZLOU1J?oc=5",
+  "title_key": "astraで自動車設計を見直すマツダとopenaiの取り組み",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDT21lTldpdXA5eTctaE9aeW95dXNHYmd4MzQ1bUNMVURoeTd6ZzZmUklNYWVfbWFBMUZOUFgzU0RhZ2FnY0w5UEN3V2pZWFhiNkNyWm1hcHMwUHJ3bW5HVEN6ZzhBemc3Y3BfdXNmc0ZCTjh3VjRnTA?oc=5",
+  "title_key": "障害発生chatgptのweb版チャットが読み込めない",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCNndjR0dhN19PUkFqMV9wQ3FHcFY5TmpsUWJwUHF4UDVSc1AxclVUR2VhZzVHNHdLdW5ocWtUbTloR2xZSnlYQTZJR19CUDlYV09uUEpkZGVrSzQxUG1lUmlIbGMwTWM5R004LUhiZUJzTkVQ?oc=5",
+  "title_key": "マイクロソフトexcel向けデータクレンジングaiを全ユーザーに提供開始ただし注意点も日付の確認は依然必要",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObFpJbzdHVVc4QWtyZWNPR000MVdVdm5KeHY2azZhT0RwX2lLZFliRmNjTHNSdm5XMFl3NUxRSU8taVB4cG03U2Fib2NaZUNST0JpZlcwdWRaYVBtLTFLb0FGODZCc3kxWkdEY2UzbjlTWDFSOW81RjUtV1RxRXR4WlNmT25BN1dTSHN3NVNhQWtNOEVHWDZKX3dYeHo?oc=5",
+  "title_key": "microsoftcopilotの新機能2026年11月",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WWGlodUM0Ml9VTG55R3lPOXhjb24xVlg2WUtaajRzbU1uXzBGa1BQNnhIZ3FQamwtM1JBcTk0UEI4UlpkY3N2VFZScW0tWEpTQjJNQnFfN3pJT0NGc0dLTEhIRXZSb29RaGc?oc=5",
+  "title_key": "githubcopilot導入企業itエンジニア新規採用が29減若手は約4割減mitとmicrosoftが5414社を分析",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYzBxa202V1RJcWhkcE8tQ2RidVlfbkFySG0xTVQyM3AwUUNpNnZpZWQ5YzJXRUxaXy10TTZzaE1OSG1sTzZJRFJhNS1QRUcwR3E2dDJJZUxlR3hnOGlQUFlXdmdjMnJxV2xHdG5B?oc=5",
+  "title_key": "anthropicがclaudeによる暗号解読を利用規約で禁止自社モデルがeccの弱点を発見したと報告された直後の措置",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOb0p5ZGN1TnlTWkFQN2VzZFp6b2lJWmdCTmxYc3lFcmJlUHliTmtXSm1HTDlNYWhydjM0NjFzbU9kZU5XNXNxTmtlRFl2b3Z2QTNWU2VxNnVYNEFvTGkzV2JYOA?oc=5",
+  "title_key": "anthropicclaudecodev21339を公開bedrockvertexfoundry経由でmodelからhaiku55を選択可能に",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzdNSzZzeWExS2pXN0o3blhudDdpRzBFNUpWUWlCSjdoRkhSRGZfbVFaaEYzNTFxTGM4VGV2Y1ktc2c3aUdtQmZYWUtEUUE3elg4LTROeHZQUXdvNmh0VjV6Yk5lSVhDSnduVVVpNWc0U0JROF9xcEFVZ0ZHSHo4VWxIUjRUT2hGdTN6Tk91Ry10T1ZLYUZNNnNaWWMybGhGUjhFNzZsQng?oc=5",
+  "title_key": "anthropicclaudeを使った暗号解読手法の開発を禁止openaiと発見した暗号技術の数学的弱点耐量子暗号への移行加速を促すセキュリティニュースのセキュ",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VU0tadlc2a0lvZWRVRGFMX05vbnZsYldka2psUzZmQTJDd2pjaGw0Zm52ZU8xRUp3Q3lqVG5OcWh4dVp6bEkxcDltY1AwU1M3dGZ5NG83RHlqYzMtVE9hUXp4YlNsZEU?oc=5",
+  "title_key": "fossidはfossidforvscodeを使ってide内の開発者にエージェントscaを提供しますinfoseekニュース",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWXVzV3JmVFFRLUg1M1pUUnBHQkdJbV92eXVUWHBQTFBlc3BBNGUzZC0tOGZUTjJCWVNRZ3A4dUJEeWJ1QUpDQXNqaWlMdFRGSmJMSkt4Z2J0WGF1Z1hjcUtTMng0c0pWOVdaZEpmN1NWbndubzNReEpwX3RkTGVDSFZPR0tLa2o1NkRjVXdxc3VRZk1TYi15c2Vzb2lnM2JnZnoweEx6WkpPWVpwYXhOVA?oc=5",
+  "title_key": "aiコーディング支援12製品を比較作業スタイル別の選定軸",
+  "date": "2026-12-10"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZG9aWFdrV0Y2TjVrRVlFdGRHRkZkSW5pdnVCS05sbnJfT3lWNDdlaksxekE1M2NqQkg4R0YzNWs4Q1Z1UDA4UThmWWk5QnVsR0FUbm9aUXNCMGowbm9CaERudGVCMmhkZkJvNmhSN2hwVHBnYk05emFpSmxSbWZjTTRZZ9IBgwFBVV95cUxOZG9aWFdrV0Y2TjVrRVlFdGRHRkZkSW5pdnVCS05sbnJfT3lWNDdlaksxekE1M2NqQkg4R0YzNWs4Q1Z1UDA4UThmWWk5QnVsR0FUbm9aUXNCMGowbm9CaERudGVCMmhkZkJvNmhSN2hwVHBnYk05emFpSmxSbWZjTTRZZw?oc=5",
+  "title_key": "openaimsnvidianotionaiエージェント間の情報共有の標準化を目指す",
+  "date": "2026-12-10"
  }
 ]
