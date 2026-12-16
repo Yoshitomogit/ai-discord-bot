@@ -1,80 +1,5 @@
 [
  {
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92ODZraHlWRXcwRkhBa3YwWTNhVG5uNFMwclJHM3VmSHdTdnByYkRQU3lmTmJoN3dZM3YzcWFnN3NYbVFiR0kzQ2VTbllzU3FodFE?oc=5",
-  "title_key": "グーグルai買い物支援ユニバーサルカートを提供開始検索とgeminiで",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVURUYzBYX3hBUTBmZmV4RVZ6b2xGenZMVGpBcmxRc2VyUEhBNnhwRTBEaEtLRFk5TnpYUVRrZExacmZ1cS1yNTVzWjlwTkM3OVBSdGh0bnFNLUQyV3BNeEVjT1dweVpjSlduNg?oc=5",
-  "title_key": "googleの新モデルgemini4argon一般提供開始使えるプラン価格",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JT2JvTWlacS1xT3ZwQWhfRDBWRGV4cER2Qm82TU1yTVE4RTBEdGhaRE0yY2VHQU1KVHFmZGlHZTZSaXNjaWIybl9ZWlBxVVVYVXZYcFpGTzI4ZWZJZHV0WExna0F1eDVYZllKSEYyc1R6bUJZ?oc=5",
-  "title_key": "googlegemini4argon公開で浮き彫りになったビッグテックの二重戦略性能競争とセキュリティ統制",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xeGlVVkpjREE3RllhaHhQbWNfQnluNTZCMFNUd25TZTY3eF9veUMzNkhWS1VfUjA4YkZ4bmJreHp5ZXI5dWhHZlQ0WWNZUDZpWlZ1RHR1RW0wSk9FbmZMblZyTUxoRk1sLVdQQw?oc=5",
-  "title_key": "aiに仕事を丸ごと任せられるかchatgptworkを使って分かった得意分野",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQW1ySGxLcE9QMnl1VEtZV2EzVmVPR3M5OGEtSzRqVUZRN3ZSYVZvdlhzejZSWlAwV3dCeHlhV2xqTUMtMnBhUFdpQzhpOXAwSklzVHhn?oc=5",
-  "title_key": "aiに先を越された数学者はどうすればいいのかopenaiによる数学論文722本一斉公開が揺さぶる研究者のキャリア生成ai事件簿大量の研究成果に検証が追いつかない",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10MmxFenA5OUp3VS1OUEc4Z19RQVFpQlhvQTdmTkdmMjB6UWY0SHpfdG5feVdOMU9TUzJTNVdreHpHNTBmQW9pbUJBdW5mVndyaGREZmk2VUwwWG5wS2lDONIBZkFVX3lxTE1HNmN1Vnhha0RxUTZwY0JCNTVOa21CaTZHSG5sWC1RWllEaHlUZTRYNXJoUTBTWnFzYWs4RUVfbnU3aldjYXFUcDAxVm9OMEkwYVVLVVBXTkg1NHZIRUZ1SXgxSTlaQQ?oc=5",
-  "title_key": "米8州がopenaiを提訴chatgptの安全性で利用者保護者を誤認させたと主張",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHcXdWT05EZlRJZDRPZ1VtczV5b0xUWVN4SzduRzB6bUNQNk05LWhWN3VrdkRxREZGbjNKWGdOQXI5NEw1TUZnOVcyU1FrM3RYRDVZenZacjJSTnVuYmdNMXJ2Zm44UFZDeFN6dkZiUE9xSnVJNzMxMTFHMDJKN1U?oc=5",
-  "title_key": "米マイクロソフト法務aicopilotforlegalを提供開始契約審査など20超のスキルビジネスit",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01QS03OVA5eWxiQ2NJVGJpajRKSjFuME9sVEpZcDBpMDE2OUp0Q3daUGJCZGhzS2RlWHMxUlhSQ19kN2x2aFZMczhyMGExU3VfdzdDSnJVOXg4Ymcwd2cyazluNnlPMk9K?oc=5",
-  "title_key": "microsoftofficeincopilotを発表wordexcelpowerpointがcopilotアプリに統合",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOXpyM1pXSUJJWXdSV09rMGU2Qlo5UUFKWFliWnQ0eTFpVVhnVlpjbmlfNzlGbGMwOFdKLUZWSmhIRjFJTS0ycURkZHFUMHFxbUZNYUlmV3NBa3VhTHdrRkR0TElmSFltaFV4eTB4QkNZcUdYdVdpdjlXUUh2NlJvY0s2YXV0OGlQZ2FTNllReFQ3RnhQekE?oc=5",
-  "title_key": "visualstudioとssmsのcopilotにrce脆弱性cve2026103572研究者がpoc公開microsoftが修正",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zYU40dDhXeV8yWlpxWUxBUFN5Umg3eGp1UjJ4RnpEcDlfd2MwX2xZUjlmZ2NBRXVFT0Vkdmh2SHpvZFZEbXVYSk5pa2RQQzhSc1lQRDRXY1lNbWNjNVVr?oc=5",
-  "title_key": "anthropicclaudeのdashboardsmotionをベータ提供開始企業データの自然言語分析とコード生成によるアニメーション制作に対応",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BYVpFZDVZOUMyZzVhUjVQQlNKbko5eENxekkyQXRqa0VZYXo3Z0hrRzltdUlBeldKcFpOUXdaWFZ0RTZCY3h4MDdvSXF6amZm?oc=5",
-  "title_key": "dhuanthropicの生成aiモデルclaudeを国内大学初となる全学導入へ",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPNjEtUXZ3ZGFsdGxEZ0VkRm1UZTIwZjFlMm5wczZ4MFdpX2VRUnYzSkYxcVQ1NjFsRl93SGNpcDV2OF8zYlZqOUtrb2R0QnZ6b3VWSUx3cS1QWW94bDhrQUxnY0d4bzJhQmc?oc=5",
-  "title_key": "デジタルハリウッド大学dhuanthropicの生成aiモデルclaudeを国内大学初となる全学導入へ",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1MOVVhN3hfWkdXM0ZrdXd3cG04czNsbTlnQVllWHdjaXkxVXlaSkc2cVRNM0RSSUNzVDJGTk9TV3ZOdw?oc=5",
-  "title_key": "cursoraiデイリー2026年10月11日openaiモデル提供は1112終了iosからローカルエージェント操作トークン7削減",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjg1ZTdoWm9jem5BY1o2eEVtXzEtWXpFcjlldllWV1UwUGkzWkhmOTRJRzV0WFRuYm1rc1BFVW5YMkdhR0pxRXROM0hfekpfOFlGZEtjRnRBVVhqMGtmVmNGOVhWUENLdXNDaUlmNEY3MF8xUkowSjhVRXFSOTZIdGNVSkpCZw?oc=5",
-  "title_key": "学生向け無料aiサブスク完全ガイド2026本当にタダで使える一覧",
-  "date": "2026-10-16"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DdzFkaW04dmV4Uy14TFBpR1E2RnJ2X2tXLVZSSVVuVjVSb1hrOEZfbmhIb2NBenVDOWl3R3dySS1HZw?oc=5",
-  "title_key": "cursoraiデイリー2026年10月13日公式の更新なしgrokbotの通信障害報告cloudagentsのネットワーク設定",
-  "date": "2026-10-16"
- },
- {
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oX2F2MXp0OEUtSjNEdW1hbDhueU1UV0Z3RUVQemQ3R2VKd09BMl9sYy1yNkUyakFkQlQ5bXZvYlAtY200TEljSUE1bDNUb2k2RVFRdUw3QWYtWWg5TnNoUzMtaXE?oc=5",
   "title_key": "グーグルaiで買い物を支援するuniversalcart米国の検索geminiから",
   "date": "2026-10-19"
@@ -1538,5 +1463,80 @@
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94bGV6NzNQZVd1UlQ1QS1Nb0ljY2l0MThFdk5IWUJGekZ3SjhLQnluaDV4aFdtamVEbElBUU5US3JyUHA2UU9GNUxNQy1JQ1FSUXZOeE9GVjYwOEJKNzFWNTIyZGJwVVVp?oc=5",
   "title_key": "ai駆動のリアルとキャリア3営業編持ち帰るからその場でつくるへai時代の営業のかたち",
   "date": "2026-12-13"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tNFcwZkJOWFhLbGZQZmJqZ0tER19sZ0prRXhlRXd2MDl5cGdFLWNKS215aXFOSFhaWTNtU2RjNVh6S1hPaXdUOEF2cFJGNDR2STZCNlRoWmxSd24wWklXV0Z3dHdrV1NRMlE?oc=5",
+  "title_key": "googlemac版geminiのpc操作自動化機能computeruseを日本でも無料提供開始",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUhQRk14dTd0MGlMMnc4X0xNRXJmWUh6SEdIYjBmZENJZ2x1OG4ta2FUMngtWl83dXJHVDIyU3BpZkFYbkFWUTRXSUlSejNFR2c3UTh4Tl9HdmZtZnVLWVJwbkZFTTJUTWxVUFVVVkhuNENla2g4eW5iMjZiMkVNTExnakNjNXFIY1hlNUxqamRpYWM3OXhwNFNuekljYms1LU12R3pvZ29CZWZ2NlE?oc=5",
+  "title_key": "jaguer年次技術交流会jaguercamp27参加登録を開始jagueraward2026最終選考会ファイナリストを発表",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WeGFnVnM1QkNmYmxCdFZuYXpEMWF2ZkRqaDBJQ3BIYnI0NU9OMW1GMzdOYy0wQXNZdzNBTXhoeFFiaXVZcGN3bnVHRjQ1Rm81dEplQw?oc=5",
+  "title_key": "グーグルaiにパソコン操作をまかせる機能を無料開放日本も対象に",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15ZlVEcjQ1X1VsWlc2ZWcxWjRtTVRKQUJVclZEbnQ0OFZjb2FvckdTQTJDWjVLTENGM3dUNzI2dTQyVzRhSS1vRzQ4Nks3VUVSQzBMZV81Z1lPZXZsLTVNV3M2LThZWGFJZ2c?oc=5",
+  "title_key": "chatgptplusaiエージェントdotへのメールでの仕事依頼が可能に読み上げ音声も改善",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HNHZZQlNGLVVfbmxxNHdsTXhrZWphQXdPQ2JENmNma2NrdDlaTnBQMi1WeDJEakluM1JhSFN0TUNDZ0kwSHk4b2FB?oc=5",
+  "title_key": "声でmacを操作chatgptskydiveとは料金と使い方活用事例を解説",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRU5MQjdNajktX2J2R2pqUUFCNDV5ODdGczVldDY2aHlNRnJ4YUJBMG5VQl9xUHBoSlZXTm5SWURVWlRXd0lMSGtUQjJUcHYwLTNr?oc=5",
+  "title_key": "openai新aiエージェントskydiveを発表実用化には課題も",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ydWl1M1I0Q3N1ekw0S3ViT3Y5LWYxeTljY2kzZ1dCUWRld1RUc2hONXBfVExPR3U5TkN3Nmk3dVkzaDhKYTAwNjQzc3NGRk5LX1JtalVYQnUtcUw1ZjhkbF9tYlJwc08yNnNsdDln?oc=5",
+  "title_key": "githubcopilotアプリがazurereposに対応aiエージェントがprレビュー対応ciエラー修正マージまでを自動化パブリックプレビュー",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BYWF3cWJ1M0FBVkwxNlZiT3FCNmlyT0tNMnpIZ0FCZzUydGkxVUZvMXdDdXpjdXlVYXVpS1NtX1ptVndtYzlQX0FxR1FjUkN2Y01yT0NTYzB0ODhwaFpuRExVbnBRb0U3ZlpWZFNDSmdaRi1B?oc=5",
+  "title_key": "マイクロソフトcopilotnotebooksを共有ワークスペースに置き換えチャットは非公開のまま維持",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wZlVITU92STV0THVNNzFiOG9sLXpISGt5dVhkbWlfdmU3ellDUDJ3M2ltSEZvTGxjaG44b2hXaE9rUjE1NWJvLTJGR282NmlGUWpF?oc=5",
+  "title_key": "copilotなぜか回答がズレる人へ年末にやっておきたいaiの大掃除3つの手順",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44QUpfMXN2VmFJWFA1NmxJbWJpQndCdzUxN25JdEt1RXpHNzNLYVdHY082a3JOMXpES3Nzcmx6UDNCbWFRNHlhRnE3VWhOSmdKaUNEZjJUVkhUQXpJb2VPTG1yalhCZlB5bzBnN2NSRlY?oc=5",
+  "title_key": "生成aiのanthropic日本と韓国で9社を通じてclaudeの再販を開始",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2RVZGJnZUdMX0IwREt6a0NCcmhNeTdmVlJmQWRtNlB4dzNHMTM5dGExU0lqSkcxaDBYdWRkaHFVX0ZKZ3FsZkVwUC13eGlaTlFzMWNwQmowSnhDWTRjcHA3azhDcTlqeWtaWllIdzZ0TTFhVDlDLTcya0I0enBBRkNseHhNYkJ1MWljc2RTNA?oc=5",
+  "title_key": "anthropicclaudeでsalesforceの一般提供を開始",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZFZObng2anZNZVRidm52dDVrSzZsUGVUVERRLU5EVG9NWGIzYzBmU3R4Uk94cjUtUXNRWlE5cU5ZRFdFRlJWekhncF9oV0NCMzJmMnFwdDNJMmRKZjF4bm9tcGtoVHlQRnFjaWdta2xseldyUEFncl9rTTVzUUU?oc=5",
+  "title_key": "anthropic秘書エージェントclaudeduetを正式提供日本を含む150以上の国地域で窓の杜",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xbDRtTUlXSnNXY1NUVFRlME5qZlhSd3RmdFI3bVo0ZDBSU0ZhQlBRNHZJb3pDdFJGc0VLbFlGSFhXM2dsR25xS05HYkxSWnJoRmljTW5pb1JjS08xeXBydkw5Y0ZDbmNibzRNOWFncEE?oc=5",
+  "title_key": "2027年のベストaiアプリビルダー10選",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HU3JwVVJjY0Y4WlFQWWEweEswa3Q1ajhPM2hTZ1RBSDEyWXNTMkQ3N3Jpd1p3Rjdaa29TLVRzX3F6eU81RVh4cTRBb25hOE5Da1lWV2dsbw?oc=5",
+  "title_key": "cloudflare開発者とaiコーディングエージェント向けにcloudflarecli10を正式公開dns設定からworkersのデプロイまで",
+  "date": "2026-12-16"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1NNZ2l5U21KeVpkVUt5a3FKTTlGQnhNdVVSb3hWR1EyOG9Fa1czak5RRFNEdXNhSUxEUTBTd29ma0VITkdnbk5zNFZYS3dyajRCVGY3RHdQS040aW9vS2oybER5dDMxZjNvTmZWMFllQ1I3OGM4aUItTHlRM0Z6TDQ2ZHNDU05PTlJidnNn?oc=5",
+  "title_key": "htmlから動画を生成aiエージェント向け動画編集ツールhyperframespcwatch",
+  "date": "2026-12-16"
  }
 ]
