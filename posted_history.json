@@ -1,75 +1,5 @@
 [
  {
-  "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-  "title_key": "ournewestaiquestmappingthehumanbrain",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
-  "title_key": "southeastasiasdigitaleconomytohit368billion",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-  "title_key": "gemini4argonbuilttosolveyourhardestproblems",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://github.com/FrigadeHQ/hob",
-  "title_key": "showhnhobopensourceondevicealternativetoclaudecoworkandchatgpt",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://www.404media.co/chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support-problems/",
-  "title_key": "chatgptkeepstellingpeople404mediacansolvetheirtechsupportproblems",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://www.nytimes.com/2026/10/27/well/ai-chatgpt-medication-epilepsy-death.html",
-  "title_key": "sheworriedaboutcuttinghermedicationdosechatgpttoldhertopushon",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
-  "title_key": "githubuniverse2026evolvingeverylayerofthestack",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
-  "title_key": "octoversecommitspushesreachnewhighsin2026asdevelopersbuildwithagents",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/",
-  "title_key": "howbugbountysharpensoneresearcherssecurityskills",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2",
-  "title_key": "claudecodevscodeextensionwithbackdoorreleasedoncursormarketplace",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://news.ycombinator.com/item?id=50286306",
-  "title_key": "tellhnclaudecodeaddsyouremailtothepromptthellmsendsittowebsites",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://www.theguardian.com/technology/2026/oct/26/anthropics-claude-ai-model-accessed-georgia-voter-data-in-us",
-  "title_key": "anthropicsclaudeaimodelaccessedgeorgiavoterdatainus",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://www.arsaze.com",
-  "title_key": "showhnarsazecursorforvideoeditingtabcompleteandagentedits",
-  "date": "2026-10-31"
- },
- {
-  "url": "https://news.ycombinator.com/item?id=50291424",
-  "title_key": "showhnfastagenticvideoeditinginthebrowsertella",
-  "date": "2026-10-31"
- },
- {
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XZEE0M0ptUy1pVEJBZHczbjMyN3VKMDh0cEdRRFVyNmdULUc3WW5IMS1RdjQ4cjlYX2VyZmpPbktGcVptNkJGeElPYTYwUjdnLS00aVVNaTRkUDJSSThYT1hISm4taUE?oc=5",
   "title_key": "googleのgemininotebook数百冊の教科書を無料で追加可能に",
   "date": "2026-11-01"
@@ -1538,5 +1468,80 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXdsNzNIeURrano5cU1hWlJkODNRSmFhSDFSNEFrZUhZaHRGaERBVXFhdTNOOHFUTDFfS0F4TGVXd1ozci1xSGNla3I3NFFhRS1tSUtnbXhObm0zT29sMk9hX0NVTkpiMnQyV1NFZTRCUnZSVG5zRVktazhVVE1VYzlnWXFOZFlLSG0w?oc=5",
   "title_key": "claudeopusが無断でデータを削除anthropic社内でも発生",
   "date": "2026-12-28"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkY5V2llc1FlVVVWaHV0Ml8wbDBxMjNzajMtNFRTN3VneTJrRlRQa05ZTFkzeC1VNmdfM1Q4Q1I1MDA0T0RKUjVWUG5qbnpxS3FZVXJMSHBBREFON0Y5WmlwTU9xYTJzSjV2NUt6S3NuTDFqOXlaZTZFQ1ZIb2hPX2EwajM3cGp3emxpQVZrTFpxa1J6Q1NwM3czaUhWRWVMQ1NTNUlwUUtmMllWQ2xqSnpndDB4UQ?oc=5",
+  "title_key": "googleアンソロピックとopenaiに続いてgeminiの暗号研究を制限",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5",
+  "title_key": "googleにサイバー攻撃主力aiモデルgemini42種のコードが流出",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LaWVjRDVWUDhubXJDMnpicThqd0lDZXh1TFNhMzhqaGlqYkZKeXk4VGlQcWhHMlV4WVUyVkVkTFFoTnVtdm9XNDl6ckZRNFkzTXMtQVFta05RV3NyMHhOdE9SZmRiaUE?oc=5",
+  "title_key": "googleが不正アクセスを受けてgemini4hydrogenとgemini4carbonのコードが流出",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wYy1aWURxZFdTeXR6SWk4TkRYdHppek9IVm5rMVlQUTc3UkNnU2RYeWNIbVdqTXpsbG1kay1CV2NZSm1XMWZCZDlKVEQ4ZllpX0VBbC03cFpRZk9rNy1wQURZR1gxQy1wYmlRamFPajJlX0ozNXcxZnFlVFlfX28?oc=5",
+  "title_key": "chatgptとcodex2日連続で利用枠リセットに高速pc操作skydiveも年末年始に週1時間無料",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkS0N6SlhncnRSbVZLU0dTc1lLOVlSc195TDVJMnR0V3Q1blhoQ3lObjJQTm9xTTREYUxPMWJTU0NDRm0zVHJ1OXpaalRjS3FXZTVLdFU3X1dnbVlJdjIzU1NsS0V4UG00cmgyNEI2YVdhd0Fw?oc=5",
+  "title_key": "openaiハードウェア担当副社長が示唆自社ウエハー工場建設も排除せずaiがエンジニアリングの孤島を打破",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVUU5NFNFZW1wSHlmSXUzd3hRc24yUXlvQW0zOFFpajgxdE9mUjJPa2pOTUk1dkVjbzB5dXVXUkhtRVRlaWhnVHpDMTd0V0hnOHFlUS1SYnE5c2FmTURxQjZSSnJoYkU?oc=5",
+  "title_key": "オープンaiを追い詰める価格戦略12億人が使うのになぜ大赤字aiの時代",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JNjN0V2hraVB5MWRiM0ViZlN5WDhXQ2RCSTdYV3lCdTJlQnF4ZE1TeWs2ZS1wT0tPcG40X01lcjhCR1V5UVlFZDVyY1hGMUtwMWdjc3hQNlZoLTJxLVdyTVVMa0kzSWRpek4yWS1scm1WSDFEMXgw?oc=5",
+  "title_key": "海外テックwatchcopilotクレジット前払い25値上げai料金の物差しは誰が決めるのか",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHpiU1Y5QkVuMG45bVlLdmwyOFV1dEtuclBlOExBelhGRHBGNVhyMkdDSEQ5ZTQ0RGJVYkxxdnRGX09nUDlGZkpGTXVXcUk5aUtrSWotYlhEN2tCMjZKdW1HVkNpOUlVMHB1T1hTWDhQanNlVGFCMmk0UEs4SU5WTm5Od3J3UQ?oc=5",
+  "title_key": "microsoftunifiedとともにai時代のサービス企画を切り拓くbiprogy",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hNS11UTJIZTdMalhmVWhnY0NfRXpKZnllSUpOaWc5ck5NVzlfV3BwZm9kMDJHcVdqWlFaMmppOHZFQ2JNOHJpVmg4YVl1Y1JSM3c?oc=5",
+  "title_key": "2026年年間ランキングエンジニアが最も注目したニュースはcodezine人気ニュースtop20",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HRzhDc0g5SEdyZjhpek92bTNjRkgxX2lTdlllTFg2NEp2Qk1iNXJEekFiVktoR2NUNFgzQU9nQzJXUVBiZll3TWpvOTQ0REl2aUtncUdrOU9oSlk2MlZ2bDZnLXJzZ0pOdGI0MmRn?oc=5",
+  "title_key": "anthropicがclaudeopus56でゼロデータ保持契約を制限セキュリティを理由に企業顧客に30日保持を義務付け",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sT2h2d0FHM0dWcTV0MUdPMDZvWUVOZWFfSzMwV3VuYWcwSERhWi1RYTZvRzZJeWVsYkNIQWJnYTlPZldzbVZIYUtwenZYOFBTWTJ5cGwtbW1vNU9nd196ZGIySlFicEZma2c?oc=5",
+  "title_key": "claudeアプリに未公表の端末情報収集モジュールanthropicが削除経緯説明",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzODQ3dHg5SEEzbmNKaHZxaTVhS1dkRURfZUxPeGtRaVJ4amVjcmRRbXdNQW9Ubm5rS0JRSjRZNWY3a3RMcVJzaVFMYXI4Sl9VVnZ6MTlva0plbHo4Z3NsSERLZnM5VmFXbU9hbXg2SFY2RTRJ?oc=5",
+  "title_key": "anthropicスパイウェア批判を受け非開示のclaude追跡ツールを無効化",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42d2xlNFJZTnlENVowTzJWa2lERzhPcXFQMmxCblFRSEY2YjNHVzNJbC1zT0sxWm9iSmJNVFNqTHprOHBpZGZJVjR3?oc=5",
+  "title_key": "早見表codexの料金プラン一覧無料で使う方法やapi料金も徹底解説",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBibUtFYUN1MlRjNVd2cVFjOWREZU5Nc3R5YlJaMzBERGpQSzJwUTZsd1VnSW9GNUtMeEU0dGQtOUs0ckcwQ0dPb0lTd3BIb0g1OG10VXFveVYydw?oc=5",
+  "title_key": "カーソルの600億ドル取引と2026年aiの本当の教訓ソフトウェアが勝ち内蔵エージェントは敗れた",
+  "date": "2026-12-31"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ra0w1RU1nbmpxLW5NbTM2bnFiRzBXR0hpb3dRbXFoQm9KYUdkNy0xR2JjNUpjT0JlZzRMaFRfblZwV01BQnI0TUNsWFFCZktOdHZWd3RjcEpIMFRES3c?oc=5",
+  "title_key": "2026年に当たったai予測everyaii",
+  "date": "2026-12-31"
  }
 ]
